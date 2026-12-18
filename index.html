@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirWatch | Smart Air Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> AirWatch<span class="brand-dot">.</span></a>
+    <div class="top-right"><span class="live-dot"></span><span>DEMO DASHBOARD</span><span class="top-pill">FY COMP PROJECT</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">SMART AIR MONITORING SYSTEM</p>
+        <h1>Know the air<br><em>around you.</em></h1>
+        <p class="hero-copy">A simple IoT-inspired dashboard concept to view air-quality sensor readings, understand changing conditions and encourage cleaner spaces.</p>
+        <div class="hero-actions">
+          <button id="refreshBtn" class="primary-btn">↻ &nbsp;Refresh readings</button>
+          <span class="updated">Last updated: <b id="updatedAt">--:--:--</b></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Air quality illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet">🌍</div><div class="float-card card-a">⌁ <span>Air data</span></div>
+        <div class="float-card card-b">♧ <span>Cleaner future</span></div>
+        <div class="air-lines"></div>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">LIVE MONITOR</p><h2>Air quality overview</h2></div>
+      <div class="location">⌖ &nbsp; Sample monitoring location</div>
+    </section>
+
+    <section class="status-panel">
+      <div class="status-icon">✧</div>
+      <div><span class="small-label">OVERALL STATUS</span><h3 id="overallStatus">Good air quality</h3><p id="statusText">Conditions look comfortable in this sample reading.</p></div>
+      <div class="aqi-block"><span class="small-label">DEMO AQI</span><strong id="aqiValue">42</strong><span>/ 500</span></div>
+    </section>
+
+    <section class="metrics">
+      <article class="metric-card">
+        <div class="metric-top"><span class="metric-icon teal">◉</span><span class="tag">GAS SENSOR</span></div>
+        <p class="metric-name">Air quality (MQ-135)</p><div class="metric-value"><strong id="mq135">42</strong><small>demo index</small></div>
+        <div class="meter"><span id="mqBar" style="width:28%"></span></div><p class="metric-note">General air-quality response</p>
+      </article>
+      <article class="metric-card">
+        <div class="metric-top"><span class="metric-icon orange">◌</span><span class="tag">GAS SENSOR</span></div>
+        <p class="metric-name">Carbon monoxide (MQ-7)</p><div class="metric-value"><strong id="mq7">18</strong><small>demo level</small></div>
+        <div class="meter"><span id="coBar" style="width:18%"></span></div><p class="metric-note">CO sensor response (not ppm)</p>
+      </article>
+      <article class="metric-card">
+        <div class="metric-top"><span class="metric-icon violet">⌁</span><span class="tag">TEMPERATURE</span></div>
+        <p class="metric-name">Temperature (LM35)</p><div class="metric-value"><strong id="temp">28.4</strong><small>°C</small></div>
+        <div class="meter"><span id="tempBar" style="width:56%"></span></div><p class="metric-note">Ambient temperature estimate</p>
+      </article>
+    </section>
+
+    <section class="lower-grid">
+      <article class="content-card chart-card">
+        <div class="card-heading"><div><p class="eyebrow">RECENT ACTIVITY</p><h3>Reading trend</h3></div><span class="demo-chip">SIMULATED DATA</span></div>
+        <div class="chart" id="chart">
+          <div class="chart-y"><span>High</span><span>Mid</span><span>Low</span></div>
+          <div class="chart-bars" id="chartBars"></div>
+        </div>
+        <div class="chart-caption"><span>Earlier</span><span>Sample readings · not connected to hardware</span><span>Now</span></div>
+      </article>
+      <article class="content-card">
+        <p class="eyebrow">HOW IT WORKS</p><h3>From sensor to screen</h3>
+        <div class="steps">
+          <div class="step"><span>01</span><div><b>Sense</b><small>MQ-135, MQ-7 and LM35 collect readings.</small></div></div>
+          <div class="step"><span>02</span><div><b>Process</b><small>Arduino reads sensor signals through its input pins.</small></div></div>
+          <div class="step"><span>03</span><div><b>Display</b><small>Values are shown on a display or shared through IoT.</small></div></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="note">
+      <b>Project note</b>
+      <p>This is a front-end demonstration made with HTML, CSS and JavaScript. The values are simulated so you can demonstrate the website without sensors. Real measurements require a correctly calibrated sensor circuit and a data connection from the Arduino or other controller.</p>
+    </section>
+    <footer><span>AirWatch · Smart Air Monitoring System</span><span>Designed as an FY Computer Engineering project</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
